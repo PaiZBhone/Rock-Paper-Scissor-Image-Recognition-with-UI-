@@ -19,7 +19,7 @@ def load_rps_model():
 
 st.title("✊ Rock Paper Scissors AI")
 st.write(
-    "An AI-powered hand gesture recognition application "
+    "A hand gesture recognition application "
     "built using a Convolutional Neural Network (CNN)."
 )
 
